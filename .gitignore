@@ -1,0 +1,22 @@
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+env/
+
+# Secrets et configuration locale
+.env
+.env.*
+!.env.example
+
+# Journaux
+*.log
+
+# Systèmes de fichiers
+.DS_Store
+Thumbs.db
+
+# Éditeurs
+.vscode/
+.idea/
